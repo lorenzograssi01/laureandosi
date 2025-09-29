@@ -1,0 +1,11 @@
+{
+    "Entries": {
+        "Entry": {
+            "nome": "TEST0",
+            "cognome": "TEST0",
+            "cod_fis": "00000000000000000",
+            "data_nascita": "1997-06-14T00:00:00.000+02:00",
+            "email_ate": "test@studenti.unipi.it"
+        }
+    }
+}
